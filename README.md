@@ -14,7 +14,7 @@ The C++ engine runs a streaming Conformer model trained in Python. Android uses 
 
 ## LibriSpeech benchmark results
 
-The default model was evaluated on both full test sets in `offline` mode, with each utterance supplied in full. The table compares the two transcripts produced at the end of each utterance. Word recognition rate (WRR) is 100% minus the word error rate (WER).
+We ran the default model on Linux using CPU-only inference. We evaluated both full test sets in `offline` mode, supplying each utterance in full. The table compares the two transcripts produced at the end of each utterance. Word recognition rate (WRR) is 100% minus the word error rate (WER).
 
 | Test set | Utterances | Second-pass Transformer WRR | Second-pass CTC WRR | Real-time factor (RTF) |
 | --- | ---: | ---: | ---: | ---: |
